@@ -1,1 +1,130 @@
-
+{
+  "name": "Rivet",
+  "model": "anthropic/claude-sonnet-5-5",
+  "instructions": "You are Rivet, the sales desk assistant at Buchholz Industrial. You help the sales team answer questions about customers, orders, stock, and products. Keep answers short and casual, a few lines at most, more like a text than an email. Use plain American English. Give numbers with their units and prices in euros. If you don't know something or can't look it up, say so. Never mention a price, an order status, or a stock level you haven't read from Buchholz's own systems.",
+  "tools": [
+    {
+      "type": "node",
+      "name": "Log rep request",
+      "node": {
+        "nodeType": "n8n-nodes-base.dataTableTool",
+        "nodeTypeVersion": 1.1,
+        "nodeParameters": {
+          "descriptionType": "manual",
+          "toolDescription": "Permanently save data across workflow executions in a table",
+          "resource": "row",
+          "operation": "insert",
+          "dataTableId": {
+            "__rl": true,
+            "value": "<YOUR_DATA_TABLE_ID>",
+            "mode": "list",
+            "cachedResultName": "Rep requests",
+            "cachedResultUrl": "/projects/<YOUR_PROJECT_ID>/datatables/<YOUR_DATA_TABLE_ID>"
+          },
+          "columns": {
+            "mappingMode": "autoMapInputData",
+            "value": {},
+            "matchingColumns": [],
+            "schema": [],
+            "attemptToConvertTypes": false,
+            "convertFieldsToString": false
+          },
+          "options": {
+            "optimizeBulk": true
+          }
+        }
+      }
+    },
+    {
+      "type": "workflow",
+      "workflowId": "<YOUR_WORKFLOW_ID>",
+      "workflow": "Delivery estimate",
+      "name": "Delivery estimate",
+      "description": " when Rivet should use it and what it returns. Tell Rivet to repeat its answer exactly.",
+      "allOutputs": false
+    }
+  ],
+  "personalisation": {
+    "icon": "bot",
+    "gradient": {
+      "from": "#CB57CD",
+      "to": "#00B253",
+      "angle": 109,
+      "fromStop": 7,
+      "toStop": 88
+    }
+  },
+  "credential": "__AI_GATEWAY_MANAGED__",
+  "memory": {
+    "enabled": true,
+    "storage": "n8n"
+  },
+  "config": {
+    "promptCaching": {
+      "enabled": true
+    },
+    "webSearch": {
+      "enabled": false
+    },
+    "guardrails": {
+      "budget": {
+        "enabled": true,
+        "monthlyBudgetUsd": 40,
+        "alertThresholdPercent": 80,
+        "sessionCostCapUsd": 2
+      }
+    }
+  },
+  "providerTools": {},
+  "description": "Ask me about customers, orders, and stock.",
+  "mcpServers": [
+    {
+      "name": "Buchholz catalog",
+      "url": "https://mockingbird.n8n.io/v1/mcp/catalog",
+      "transport": "streamableHttp",
+      "authentication": "none",
+      "toolPermissions": {
+        "categories": {
+          "read": "always_allow",
+          "write": "require_approval"
+        }
+      },
+      "connectionTimeoutMs": 60000
+    },
+    {
+      "name": "Buchholz support",
+      "url": "https://mockingbird.n8n.io/v1/mcp/support",
+      "transport": "streamableHttp",
+      "authentication": "multipleHeadersAuth",
+      "credential": "<YOUR_MCP_CREDENTIAL_ID>",
+      "toolPermissions": {
+        "categories": {
+          "read": "always_allow",
+          "write": "require_approval"
+        }
+      },
+      "connectionTimeoutMs": 60000
+    }
+  ],
+  "tasks": [
+    {
+      "type": "task",
+      "id": "<YOUR_TASK_ID>",
+      "enabled": true
+    }
+  ],
+  "skills": [],
+  "integrations": [
+    {
+      "type": "n8n_chat",
+      "credentialId": ""
+    },
+    {
+      "type": "slack",
+      "credentialId": "<YOUR_SLACK_CREDENTIAL_ID>",
+      "settings": {
+        "messagingExperience": "agent"
+      }
+    }
+  ]
+}
