@@ -1,1 +1,93 @@
-
+{
+  "name": "Section 1 - Academy Registration",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "c29cf439-2f44-48f0-ac67-71369fdb25ee",
+      "name": "TriggerManual"
+    },
+    {
+      "parameters": {
+        "url": "https://learn.app.n8n.cloud/webhook/course/foundations/register",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "assessment_id",
+              "value": "<YOUR_ASSESSMENT_ID>"
+            },
+            {
+              "name": "workflow_name",
+              "value": "Section 1 - Academy Registration"
+            },
+            {
+              "name": "tag",
+              "value": "foundations-course"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        224,
+        0
+      ],
+      "id": "f7f89876-81f4-4572-82ad-0a733c93e838",
+      "name": "SubmitRegistration",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "<YOUR_CREDENTIAL_ID>",
+          "name": "Header Auth account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "TriggerManual": {
+      "main": [
+        [
+          {
+            "node": "SubmitRegistration",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SubmitRegistration": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "<YOUR_VERSION_ID>",
+  "meta": {
+    "instanceId": "<YOUR_INSTANCE_ID>"
+  },
+  "nodeGroups": [],
+  "id": "<YOUR_WORKFLOW_ID>",
+  "tags": [
+    {
+      "updatedAt": "2026-12-04T06:24:24.063Z",
+      "createdAt": "2026-12-04T06:24:24.063Z",
+      "id": "g043K9kdsA19wE56",
+      "name": "n8n101"
+    }
+  ]
+}
