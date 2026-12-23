@@ -3,6 +3,8 @@
 **Course:** n8n Academy — **N8N103: In Practice: AI, Testing & Best Practices** (Section 1)  
 **Workflow File:** [`feedback_agent.json`](./feedback_agent.json)
 
+![Customer Service AI Agent Workflow Architecture](./workflow-architecture.png)
+
 ---
 
 ## What This Workflow Does

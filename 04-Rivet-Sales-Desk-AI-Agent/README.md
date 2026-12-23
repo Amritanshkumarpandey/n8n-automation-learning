@@ -1,7 +1,15 @@
-# Rivet — Sales Desk AI Agent
+# Rivet — Sales Desk AI Agent (n8n)
 
 **Role:** Sales Desk Assistant for **Buchholz Industrial**  
 **Agent Config File:** [`rivet_agent.json`](./rivet_agent.json)
+
+![Rivet Agent Overview](./assets/rivet.png)
+
+![Rivet Capabilities](./assets/capabilities.png)
+
+![Rivet Chat Demo](./assets/rivet-demo.png)
+
+![Rivet Slack Demo](./assets/rivet-slack-demo.png)
 
 ---
 

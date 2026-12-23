@@ -1,6 +1,10 @@
 # n8n Automation & AI Agents — Portfolio
 
-Hands-on **AI Agents**, **API Integration Pipelines**, and **Workflow Automations** built with **n8n** — including a production-style **Sales Desk AI Agent (Rivet)** and all 5 projects from the **n8n Academy Foundations Program (N8N101, N8N102, N8N103)**.
+**Author:** Amritansh Kumar Pandey  
+**Platform:** n8n (Workflow Automation, API Integration & AI Agents)  
+**Program:** n8n Academy Foundations Program (**N8N101**, **N8N102**, **N8N103**) + Custom AI Agent (**Rivet**)
+
+Hands-on **AI Agents**, **API Integration Pipelines**, and **Workflow Automations** built with **n8n** — including a production-style **Sales Desk AI Agent (Rivet)** and all workflows from the **n8n Academy** courses (**N8N101**, **N8N102**, **N8N103**).
 
 ---
 
@@ -8,26 +12,51 @@ Hands-on **AI Agents**, **API Integration Pipelines**, and **Workflow Automation
 
 **Rivet** is an AI-powered sales desk assistant built for **Buchholz Industrial** using n8n's Agent Builder (`anthropic/claude-sonnet-5-5`). It answers sales team questions about **customers, orders, stock, and products** directly in **Slack** and **n8n Chat** using live company systems.
 
-- **Key Features:**
-  - **MCP Servers (`streamableHttp`):** Connected to `Buchholz catalog` and `Buchholz support` with read/write permission controls (`read: always_allow`, `write: require_approval`)
-  - **Tools & Data:** Logs sales rep requests into an **n8n Data Table** (`Rep requests`) and calls a **Delivery estimate** sub-workflow
-  - **Memory & Guardrails:** Built-in n8n memory, prompt caching, web search disabled (zero hallucination), and budget caps (`$40/month`, `$2/session`)
-- **Files & Demos:**
-  - [View Rivet Documentation](./Rivet%20%E2%80%94%20AI%20Agent/README.md)
-  - [Rivet Agent Config (`rivet_agent.json`)](./Rivet%20%E2%80%94%20AI%20Agent/rivet_agent.json)
-  - [Slack Demo Screenshot](./Rivet%20%E2%80%94%20AI%20Agent/assets/rivet-slack-demo.png) · [Capabilities](./Rivet%20%E2%80%94%20AI%20Agent/assets/capabilities.png)
+- **MCP Servers (`streamableHttp`):** Connected to `Buchholz catalog` and `Buchholz support` with read/write permission controls (`read: always_allow`, `write: require_approval`)
+- **Tools & Data:** Logs sales rep requests into an **n8n Data Table** (`Rep requests`) and calls a **Delivery estimate** sub-workflow
+- **Memory & Guardrails:** Built-in n8n memory, prompt caching, web search disabled (zero hallucination), and budget caps (`$40/month`, `$2/session`)
+- **Links:** [Rivet README](./04-Rivet-Sales-Desk-AI-Agent/README.md) · [Agent Config (`rivet_agent.json`)](./04-Rivet-Sales-Desk-AI-Agent/rivet_agent.json)
+
+![Rivet Agent Overview](./04-Rivet-Sales-Desk-AI-Agent/assets/rivet.png)
+
+![Rivet Capabilities](./04-Rivet-Sales-Desk-AI-Agent/assets/capabilities.png)
+
+![Rivet Chat Demo](./04-Rivet-Sales-Desk-AI-Agent/assets/rivet-demo.png)
+
+![Rivet Slack Demo](./04-Rivet-Sales-Desk-AI-Agent/assets/rivet-slack-demo.png)
 
 ---
 
-## n8n Academy Projects (Sections 1 – 5)
+## n8n Academy Courses & Workflows
 
-| Section | Project | Course | Key Concepts | Docs | Workflow |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Section 1** | **Academy Registration** | N8N101 | Manual Trigger, HTTP Request (`GET`), Query Params, Header Auth | [README](./Section-1-Academy-Registration/README.md) | [JSON](./Section-1-Academy-Registration/academy-registration.json) |
-| **Section 2** | **Sales Data Pipeline** | N8N101 | Split Out, Set expressions, IF branching, Summarize by region, Rename Keys, CSV Binary Upload | [Docs](./Section-2-Sales-Data-Pipeline/documentation.md) | [JSON](./Section-2-Sales-Data-Pipeline/sales_data_pipeline.json) |
-| **Section 3** | **API Integration Pipeline** | N8N102 | HTTP Pagination (`$pageCount`), Parallel Calls, Merge Enrichment, Aggregate, `IF` + `Filter`, `Split In Batches`, Switch + Fallback | [README](./Section-3-API-Integration-Pipeline/README.md) | [JSON](./Section-3-API-Integration-Pipeline/api_integration_pipeline.json) |
-| **Section 4** | **AI Feedback Pipeline** | N8N103 | Basic LLM Chain, Multi-Model Groq (`20b` + `120b`), Structured Output Parser, `Retry On Fail`, Set Mapping | [README](./Section-4-Feedback_Pipeline-/README.md) | [JSON](./Section-4-Feedback_Pipeline-/feedback_pipeline.json) |
-| **Section 5** | **Customer Service AI Agent** | N8N103 | Chat Trigger, AI Agent, Groq LLM, 3 HTTP Request Tools (`$fromAI`), System Prompt & Tool Descriptions | [README](./Section-5-Customer-Service-AI%20Agent/README.md) | [JSON](./Section-5-Customer-Service-AI%20Agent/feedback_agent.json) |
+| Course | Section / Project | Key Concepts & Nodes | Docs | Workflow |
+| :--- | :--- | :--- | :--- | :--- |
+| **N8N101:** Essentials — Your First Workflows | **Section 1 — Academy Registration** | Manual Trigger, HTTP Request (`GET`), Query Parameters, Header Auth | [README](./01-N8N101-Foundation-Certification/Section-1-n8n-Foundations/README.md) | [JSON](./01-N8N101-Foundation-Certification/Section-1-n8n-Foundations/academy_registration.json) |
+| **N8N101:** Essentials — Your First Workflows | **Section 2 — Sales Data Pipeline** | Split Out, Set expressions, IF branching, Summarize by region, Rename Keys, CSV Binary Upload | [README](./01-N8N101-Foundation-Certification/Section-2-Sales-Data-Pipeline/README.md) | [JSON](./01-N8N101-Foundation-Certification/Section-2-Sales-Data-Pipeline/sales_data_pipeline.json) |
+| **N8N102:** Integrations — APIs & Connected Workflows | **Section 1 — API Integration Pipeline** | HTTP Pagination (`$pageCount + 1`), Parallel Calls, Merge Enrichment, Aggregate, `IF` + `Filter`, `Split In Batches`, Switch + Fallback | [README](./02-N8N102-API-Integration-Pipeline/Section-1-API-Integration-Pipeline/README.md) | [JSON](./02-N8N102-API-Integration-Pipeline/Section-1-API-Integration-Pipeline/api_integration_pipeline.json) |
+| **N8N103:** In Practice — AI, Testing & Best Practices | **Section 1 — AI Feedback Pipeline** | Basic LLM Chain, Multi-Model Groq (`20b` + `120b`), Structured Output Parser, `Retry On Fail`, Set Mapping | [README](./03-N8N103-In-Practice/Section-1-Feedback-Pipeline/README.md) | [JSON](./03-N8N103-In-Practice/Section-1-Feedback-Pipeline/feedback_pipeline.json) |
+| **N8N103:** In Practice — AI, Testing & Best Practices | **Section 1 — Customer Service AI Agent** | Chat Trigger, AI Agent, Groq LLM, 3 HTTP Request Tools (`$fromAI`), System Prompt & Tool Descriptions | [README](./03-N8N103-In-Practice/Section-1-Feedback-Agent/README.md) | [JSON](./03-N8N103-In-Practice/Section-1-Feedback-Agent/feedback_agent.json) |
+
+---
+
+## Workflow Previews
+
+### N8N101 — Section 1: Academy Registration
+![N8N101 Section 1 Workflow](./01-N8N101-Foundation-Certification/Section-1-n8n-Foundations/workflow-architecture.png)
+
+### N8N101 — Section 2: Sales Data Pipeline
+![N8N101 Section 2 Workflow](./01-N8N101-Foundation-Certification/Section-2-Sales-Data-Pipeline/assets/workflow-architecture.png)
+
+![Regional Sales Investment Analysis](./01-N8N101-Foundation-Certification/Section-2-Sales-Data-Pipeline/assets/regional-sales-investment-analysis.png)
+
+### N8N102 — Section 1: API Integration Pipeline
+![N8N102 Section 1 Workflow](./02-N8N102-API-Integration-Pipeline/Section-1-API-Integration-Pipeline/workflow-architecture.png)
+
+### N8N103 — Section 1: AI Feedback Pipeline
+![N8N103 Feedback Pipeline Workflow](./03-N8N103-In-Practice/Section-1-Feedback-Pipeline/workflow-architecture.png)
+
+### N8N103 — Section 1: Customer Service AI Agent
+![N8N103 Customer Service AI Agent Workflow](./03-N8N103-In-Practice/Section-1-Feedback-Agent/workflow-architecture.png)
 
 ---
 
@@ -36,34 +65,41 @@ Hands-on **AI Agents**, **API Integration Pipelines**, and **Workflow Automation
 ```text
 n8n-automation-learning/
 ├── README.md
-├── Rivet — AI Agent/
-│   ├── README.md
-│   ├── rivet_agent.json
-│   └── assets/
-│       ├── rivet.png
-│       ├── capabilities.png
-│       ├── rivet-demo.png
-│       └── rivet-slack-demo.png
-├── Section-1-Academy-Registration/
-│   ├── README.md
-│   ├── academy-registration.json
-│   └── workflow-architecture.png
-├── Section-2-Sales-Data-Pipeline/
-│   ├── documentation.md
-│   ├── sales_data_pipeline.json
-│   └── assets/
-├── Section-3-API-Integration-Pipeline/
-│   ├── README.md
-│   ├── api_integration_pipeline.json
-│   └── workflow-architecture.png
-├── Section-4-Feedback_Pipeline-/
-│   ├── README.md
-│   ├── feedback_pipeline.json
-│   └── workflow-architecture.png
-└── Section-5-Customer-Service-AI Agent/
+├── 01-N8N101-Foundation-Certification/
+│   ├── Section-1-n8n-Foundations/
+│   │   ├── README.md
+│   │   ├── academy_registration.json
+│   │   └── workflow-architecture.png
+│   └── Section-2-Sales-Data-Pipeline/
+│       ├── README.md
+│       ├── sales_data_pipeline.json
+│       └── assets/
+│           ├── README.md
+│           ├── regional-sales-investment-analysis.png
+│           ├── sendreport-success-response.jpeg
+│           └── workflow-architecture.png
+├── 02-N8N102-API-Integration-Pipeline/
+│   └── Section-1-API-Integration-Pipeline/
+│       ├── README.md
+│       ├── api_integration_pipeline.json
+│       └── workflow-architecture.png
+├── 03-N8N103-In-Practice/
+│   ├── Section-1-Feedback-Pipeline/
+│   │   ├── README.md
+│   │   ├── feedback_pipeline.json
+│   │   └── workflow-architecture.png
+│   └── Section-1-Feedback-Agent/
+│       ├── README.md
+│       ├── feedback_agent.json
+│       └── workflow-architecture.png
+└── 04-Rivet-Sales-Desk-AI-Agent/
     ├── README.md
-    ├── feedback_agent.json
-    └── workflow-architecture.png
+    ├── rivet_agent.json
+    └── assets/
+        ├── capabilities.png
+        ├── rivet-demo.png
+        ├── rivet-slack-demo.png
+        └── rivet.png
 ```
 
 ---

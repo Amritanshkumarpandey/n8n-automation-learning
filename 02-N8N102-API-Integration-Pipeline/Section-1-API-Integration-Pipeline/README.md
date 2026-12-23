@@ -1,7 +1,9 @@
-# Section 3 — API Integration Pipeline (N8N102)
+# Section 1 — API Integration Pipeline (N8N102)
 
-**Course:** n8n Academy — N8N102 (Section 1)  
+**Course:** n8n Academy — **N8N102: Integrations: APIs & Connected Workflows** (Section 1)  
 **Workflow File:** [`api_integration_pipeline.json`](./api_integration_pipeline.json)
+
+![N8N102 Workflow Architecture](./workflow-architecture.png)
 
 ---
 

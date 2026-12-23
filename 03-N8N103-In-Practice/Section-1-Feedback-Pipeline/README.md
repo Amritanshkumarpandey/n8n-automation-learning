@@ -3,6 +3,8 @@
 **Course:** n8n Academy — **N8N103: In Practice: AI, Testing & Best Practices** (Section 1)  
 **Workflow File:** [`feedback_pipeline.json`](./feedback_pipeline.json)
 
+![Feedback Pipeline Workflow Architecture](./workflow-architecture.png)
+
 ---
 
 ## What This Workflow Does
@@ -23,7 +25,7 @@ This n8n workflow automatically fetches customer feedback from an API, uses AI (
 
 ---
 
-## What I Learned (N8N103)
+## What I Learned
 
 - How to use **Basic LLM Chain** (`chainLlm`) with **Groq Chat Model** in n8n
 - How to force clean JSON output from an AI model using **Structured Output Parser** (`outputParserStructured`)

@@ -3,6 +3,8 @@
 **Course:** n8n Academy — **N8N101: Essentials: Your First Workflows** (Section 2)  
 **Workflow File:** [`sales_data_pipeline.json`](./sales_data_pipeline.json)
 
+![Section 2 Workflow Architecture](./assets/workflow-architecture.png)
+
 ---
 
 ## What This Workflow Does
