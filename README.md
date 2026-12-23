@@ -64,6 +64,7 @@ Hands-on **AI Agents**, **API Integration Pipelines**, and **Workflow Automation
 
 ```text
 n8n-automation-learning/
+├── LICENSE
 ├── README.md
 ├── 01-N8N101-Foundation-Certification/
 │   ├── Section-1-n8n-Foundations/
@@ -120,3 +121,12 @@ n8n-automation-learning/
 2. In n8n, go to **Workflows → Import from File** and select the `.json`.
 3. Connect your own **Credentials** (Header Auth, Groq, Slack, MCP, etc.) and replace placeholder IDs (`<YOUR_ASSESSMENT_ID>` / `REPLACE_WITH_YOUR_ASSESSMENT_ID`).
 4. Click **Execute Workflow** (or **Open Chat** for agents) to run it.
+
+---
+
+## Author & License
+
+- **Author:** Amritansh Kumar Pandey
+- **Professional Focus:** Data Science | Data Engineering | AI/ML | Workflow Automation & AI Agents
+- **Technologies:** n8n, LangChain AI Agents & LLM Chains, Anthropic Claude (`claude-sonnet-5-5`), Groq (`openai/gpt-oss-20b`, `openai/gpt-oss-120b`), Model Context Protocol (MCP), REST APIs, Slack, and JSON/CSV Pipelines
+- **License:** MIT License — This project is open-source under the MIT License. See the [LICENSE](./LICENSE) file for details.
